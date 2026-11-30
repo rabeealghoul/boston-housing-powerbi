@@ -16,7 +16,7 @@ This project complements my previous Python-based [Boston House Prices Analysis]
 - **Data Source:** Boston Housing Dataset (CSV).
 
 ## 🖼️ Dashboard Preview
-*(هنا ضع صورة للوحة التحكم، يمكنك سحب الصورة وإفلاتها داخل ملف README هنا)*
+<img width="1915" height="975" alt="لقطة شاشة 2026-11-30 124633" src="https://github.com/user-attachments/assets/97456300-05f1-44f2-b798-46398a5e08e6" />
 
 ## 🚀 How to Use
 1. Download the `BostonHousing.pbix` file from this repository.
